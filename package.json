@@ -1,0 +1,22 @@
+{
+  "name": "plantmatch",
+  "version": "1.0.0",
+  "description": "A plant based web page where i can see which user havs liked multiple plants abd give suggestion on thata basis.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AKartikOne/plantMatch.git"
+  },
+  "author": "Abhishek Kartik",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AKartikOne/plantMatch/issues"
+  },
+  "homepage": "https://github.com/AKartikOne/plantMatch#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
